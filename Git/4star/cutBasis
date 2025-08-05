@@ -1,0 +1,114 @@
+cutBasis = {{d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]]}, 
+     {d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+       d[Log[T[2]/T[1]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      -(d[Log[B[5]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]])}, {d[Log[B[6]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+       d[Log[B[4]]] \[Wedge] d[Log[T[3]/T[2]]], 
+      -(d[Log[B[6]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]]), d[Log[B[6]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[4]]]}, 
+     {-(d[Log[B[7]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]/T[2]]]), -(d[Log[B[7]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]]), 
+      -(d[Log[B[7]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]])}, {d[Log[B[8]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+       d[Log[T[2]/T[1]]] \[Wedge] d[Log[T[3]/T[1]]], 
+      -(d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+        d[Log[T[3]/T[2]]]), d[Log[B[8]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+       d[Log[B[4]]] \[Wedge] d[Log[T[3]/T[2]]], d[Log[B[8]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]] \[Wedge] d[Log[T[2]/T[1]]], 
+      -(d[Log[B[8]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+        d[Log[T[2]/T[1]]]), d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[4]]] - d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[4]]], 
+      -(d[Log[B[8]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]]), -(d[Log[B[8]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[1]]] \[Wedge] d[Log[B[4]]])}, 
+     {-(d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[2]/T[1]]] \[Wedge] d[Log[T[4]/T[1]]]), 
+      d[Log[B[9]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[T[4]/T[2]]], -(d[Log[B[9]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]/T[2]]]), d[Log[B[9]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]] \[Wedge] d[Log[T[2]/T[1]]], 
+      d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[T[2]/T[1]]], d[Log[B[9]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      -(d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+         d[Log[B[3]]]) + d[Log[B[9]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[3]]], 
+      -(d[Log[B[9]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]]), d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[1]]] \[Wedge] d[Log[B[3]]]}, 
+     {-(d[Log[B[10]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[T[3]/T[2]]] \[Wedge] d[Log[T[4]/T[2]]]), 
+      -(d[Log[B[10]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]/T[2]]]), -(d[Log[B[10]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[1]]] \[Wedge] d[Log[T[4]/T[2]]]), d[Log[B[10]]] \[Wedge] 
+       d[Log[B[1]]] \[Wedge] d[Log[B[4]]] \[Wedge] d[Log[T[3]/T[2]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+       d[Log[T[3]/T[2]]], -(d[Log[B[10]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]]), d[Log[B[10]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]], 
+      -(d[Log[B[10]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[B[4]]]), -(d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+         d[Log[B[1]]] \[Wedge] d[Log[B[2]]]) + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[2]]]}, 
+     {d[Log[B[11]]] \[Wedge] d[Log[T[2]/T[1]]] \[Wedge] 
+       d[Log[T[3]/T[1]]] \[Wedge] d[Log[T[4]/T[1]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+       d[Log[T[3]/T[2]]] \[Wedge] d[Log[T[4]/T[2]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[T[3]/T[2]]] \[Wedge] d[Log[T[4]/T[2]]]), 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[2]/T[1]]] \[Wedge] d[Log[T[4]/T[1]]]), 
+      d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[T[2]/T[1]]] \[Wedge] 
+       d[Log[T[4]/T[1]]], d[Log[B[11]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+       d[Log[T[2]/T[1]]] \[Wedge] d[Log[T[3]/T[1]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]/T[1]]] \[Wedge] d[Log[T[3]/T[1]]]), 
+      d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[T[4]/T[2]]], d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]/T[2]]] - d[Log[B[11]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[T[4]/T[2]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+        d[Log[T[3]/T[2]]]), -(d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+         d[Log[B[6]]] \[Wedge] d[Log[T[3]/T[2]]]) + d[Log[B[11]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]/T[2]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]/T[2]]]), -(d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[1]]] \[Wedge] d[Log[T[4]/T[2]]]), d[Log[B[11]]] \[Wedge] 
+       d[Log[B[1]]] \[Wedge] d[Log[B[4]]] \[Wedge] d[Log[T[3]/T[2]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+       d[Log[T[3]/T[2]]], d[Log[B[11]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]] \[Wedge] d[Log[T[2]/T[1]]], d[Log[B[11]]] \[Wedge] 
+       d[Log[B[8]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[2]/T[1]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[4]]] \[Wedge] 
+        d[Log[T[2]/T[1]]]), -(d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+         d[Log[B[5]]] \[Wedge] d[Log[T[2]/T[1]]]) + d[Log[B[11]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[2]/T[1]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], -(d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+         d[Log[B[6]]] \[Wedge] d[Log[B[3]]]) + d[Log[B[11]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] - d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+         d[Log[B[2]]]) + d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[2]]] + d[Log[B[11]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[2]]] - 
+       d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[2]]] - d[Log[B[11]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[2]]] + d[Log[B[11]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[2]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[1]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]]), d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+       d[Log[B[1]]] \[Wedge] d[Log[B[3]]], 
+      -(d[Log[B[11]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[1]]] \[Wedge] 
+        d[Log[B[4]]]), d[Log[B[11]]] \[Wedge] d[Log[B[8]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[1]]] - d[Log[B[11]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[1]]]}}

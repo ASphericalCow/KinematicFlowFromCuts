@@ -1,0 +1,1900 @@
+cutBasis = {{d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]]}, 
+     {d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]]}, {d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[4]]]}, 
+     {d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]]}, {d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[8]]]}, 
+     {d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[9]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[9]]]}, {d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[4]]], d[Log[B[10]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[10]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+       d[Log[B[4]]]}, {d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[7]]]}, 
+     {d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[11]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[11]]], d[Log[B[11]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[11]]], d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[11]]] + d[Log[B[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]]}, 
+     {d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[12]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[12]]], d[Log[B[12]]] \[Wedge] 
+       d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[12]]] + d[Log[B[12]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[9]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[12]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[12]]]}, {d[Log[B[1]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]], d[Log[B[1]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[13]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[13]]] + d[Log[B[1]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[13]]]}, {d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[8]]], d[Log[B[8]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[8]]]}, 
+     {d[Log[B[1]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[14]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[14]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[14]]], d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+       d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[14]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[9]]]}, 
+     {d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[15]]]}, 
+     {d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[16]]]}, 
+     {d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], d[Log[B[17]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[17]]]}, 
+     {d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[18]]], d[Log[B[18]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]], d[Log[B[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[18]]], d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[18]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[18]]], d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[18]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[18]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[18]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[18]]], d[Log[B[18]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[18]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[18]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]], d[Log[B[18]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[18]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[13]]] + 
+       d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[13]]], d[Log[B[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[18]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[18]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[18]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[18]]], 
+      d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[B[18]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[18]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]], d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[18]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[18]]], d[Log[B[18]]] \[Wedge] 
+       d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[B[18]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[13]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[18]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[18]]] + d[Log[B[10]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[18]]] + d[Log[B[18]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[18]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[18]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[18]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[18]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[10]]] \[Wedge] d[Log[B[18]]]}, 
+     {d[Log[B[19]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[19]]], d[Log[B[19]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[19]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[19]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[19]]], d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[11]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[11]]], d[Log[B[19]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[19]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[19]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[19]]], d[Log[B[19]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[19]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[19]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[11]]], d[Log[B[19]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[19]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[B[1]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[19]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[19]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[11]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[19]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[11]]], d[Log[B[19]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], d[Log[B[10]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[19]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[19]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[11]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[19]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[19]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[19]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[19]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[19]]] \[Wedge] d[Log[B[11]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[19]]] \[Wedge] 
+        d[Log[B[8]]]}, {d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[20]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + d[Log[B[20]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[20]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[20]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[9]]] + d[Log[B[20]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[20]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[20]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[20]]] + d[Log[B[20]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[14]]] + 
+       d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[14]]], d[Log[B[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[20]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[20]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[12]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[20]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[12]]], d[Log[B[20]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[20]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[20]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[12]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[20]]] + 
+       d[Log[B[12]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[20]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[20]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]] + d[Log[B[20]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[20]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[12]]] \[Wedge] d[Log[B[20]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[20]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[20]]] \[Wedge] d[Log[B[12]]]}, 
+     {d[Log[B[21]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[21]]], d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[21]]], d[Log[B[15]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[11]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[11]]], d[Log[B[21]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[21]]], d[Log[B[21]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[21]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[21]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[21]]], d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[21]]], 
+      d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[21]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[11]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[15]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[21]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[4]]] + d[Log[B[21]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[11]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[21]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[21]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[21]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[21]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[21]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[21]]] \[Wedge] 
+        d[Log[B[11]]] + d[Log[B[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[21]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[21]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[21]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[15]]]}, 
+     {d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[22]]], d[Log[B[22]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[16]]], d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[22]]], d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[12]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[12]]], d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[22]]], d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[22]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[22]]], d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + d[Log[B[12]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[9]]] + 
+       d[Log[B[22]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[22]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[22]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[22]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[22]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[22]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[16]]], d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[22]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[22]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[12]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[B[12]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[22]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[22]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[22]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[22]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[4]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[12]]] + d[Log[B[12]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[22]]] \[Wedge] d[Log[B[9]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[22]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[22]]] + d[Log[B[22]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[22]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[22]]]}, 
+     {d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[23]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[23]]], d[Log[B[23]]] \[Wedge] 
+       d[Log[B[9]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[9]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[23]]], d[Log[B[8]]] \[Wedge] 
+       d[Log[B[23]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[23]]]}, 
+     {d[Log[B[24]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[24]]], d[Log[B[15]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[24]]], d[Log[B[8]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[24]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[24]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[24]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[24]]], d[Log[B[24]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[24]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[24]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]], d[Log[B[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[24]]], d[Log[B[8]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[24]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[24]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[15]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[B[24]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[24]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[24]]], 
+      d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[24]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[4]]] + d[Log[B[24]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[B[24]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[24]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]] + d[Log[B[24]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[24]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[24]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + d[Log[B[24]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[15]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]] + d[Log[B[24]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[13]]] + 
+       d[Log[B[24]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[24]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[24]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[24]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[24]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[13]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[24]]]}, 
+     {d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[25]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[25]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[25]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+       d[Log[B[9]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[25]]]}, 
+     {d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[26]]], d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[26]]], d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[17]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[B[17]]], d[Log[B[26]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[26]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[14]]], d[Log[B[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[26]]], d[Log[B[8]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[26]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[26]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[26]]], d[Log[B[26]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[26]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[26]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[26]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[26]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[9]]] + d[Log[B[26]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[26]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[26]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[B[17]]], d[Log[B[8]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[B[26]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[26]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[14]]] + d[Log[B[26]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[26]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[26]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[26]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], d[Log[B[26]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[26]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[26]]] \[Wedge] d[Log[B[4]]] + d[Log[B[26]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[26]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]] + d[Log[B[26]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[26]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[26]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[26]]] \[Wedge] d[Log[B[17]]]}, 
+     {d[Log[B[27]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[27]]], d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[17]]], d[Log[B[27]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[27]]], d[Log[B[27]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[27]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[27]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[16]]], d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[27]]], d[Log[B[15]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[27]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[27]]], d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + d[Log[B[17]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[9]]] + 
+       d[Log[B[27]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[27]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[27]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[27]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[27]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[27]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[27]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + d[Log[B[27]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[27]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[7]]], d[Log[B[27]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + d[Log[B[27]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[27]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] 
+        d[Log[B[27]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[27]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[4]]] + d[Log[B[27]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[27]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[8]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[B[27]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[27]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[27]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[15]]], d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[27]]]}, 
+     {d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[28]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[28]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[28]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[28]]], d[Log[B[28]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[13]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[13]]] + d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[13]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[28]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[28]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[11]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[11]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[28]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[28]]], d[Log[B[28]]] \[Wedge] 
+       d[Log[B[13]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[13]]] + d[Log[B[28]]] \[Wedge] d[Log[B[13]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[10]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[11]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[13]]] \[Wedge] d[Log[B[4]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[11]]], 
+      d[Log[B[28]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[13]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[28]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[28]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[28]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[28]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[11]]] \[Wedge] d[Log[B[28]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[28]]] \[Wedge] d[Log[B[11]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[11]]] \[Wedge] d[Log[B[28]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+       d[Log[B[28]]]}, {d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[7]]], d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[12]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[12]]], d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[29]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[29]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[9]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[29]]] + 
+       d[Log[B[29]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[29]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[29]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[25]]] + 
+       d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[25]]], d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[12]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[12]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[29]]], d[Log[B[29]]] \[Wedge] 
+       d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[29]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[29]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[12]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[29]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+        d[Log[B[12]]] + d[Log[B[12]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[29]]] \[Wedge] d[Log[B[9]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[29]]] + d[Log[B[10]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[29]]] + d[Log[B[29]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[7]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[29]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[12]]] \[Wedge] d[Log[B[29]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+       d[Log[B[29]]] \[Wedge] d[Log[B[12]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[29]]]}, 
+     {d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[30]]], d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[30]]], d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[23]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[23]]], d[Log[B[30]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[14]]], d[Log[B[30]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[30]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[30]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[30]]], d[Log[B[30]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[30]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[9]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[T[4]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[30]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[30]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[14]]] + d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[30]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[23]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[B[30]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[23]]], d[Log[B[30]]] \[Wedge] d[Log[B[14]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[4]]], d[Log[B[30]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[14]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[30]]], d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[4]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[30]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[14]]] + d[Log[B[30]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[14]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[23]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[30]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[8]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[30]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[30]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+       d[Log[B[30]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[30]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[30]]] \[Wedge] d[Log[B[23]]]}, 
+     {d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[31]]], d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[23]]], d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[31]]], d[Log[B[31]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[16]]], d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[31]]], d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[31]]], d[Log[B[15]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[31]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[31]]], d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[T[4]]] + d[Log[B[23]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[9]]] + 
+       d[Log[B[31]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[16]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[16]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[23]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[31]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[31]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[4]]] + d[Log[B[31]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[16]]] \[Wedge] d[Log[B[9]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[31]]] \[Wedge] d[Log[B[16]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[31]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[16]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[31]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] 
+        d[Log[B[31]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[8]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[31]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[31]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[15]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[31]]]}, 
+     {d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[32]]], d[Log[B[32]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[25]]], d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[32]]], d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[32]]], d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[15]]], d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[17]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[17]]], d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[32]]], d[Log[B[8]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[32]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[32]]], d[Log[B[8]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[32]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[17]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[9]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[17]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[17]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[4]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[25]]] + d[Log[B[32]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[32]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+       d[Log[B[8]]], d[Log[B[15]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[32]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[25]]], d[Log[B[1]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[15]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[32]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[17]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[17]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[32]]] \[Wedge] d[Log[B[4]]] + d[Log[B[32]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[17]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[9]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[17]]] \[Wedge] d[Log[B[32]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[32]]] \[Wedge] 
+       d[Log[B[17]]], d[Log[B[32]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[25]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[32]]]}, 
+     {d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[25]]], d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[23]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[23]]], d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[33]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]] + d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[8]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[8]]], d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[7]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[33]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[5]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[4]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[4]]], d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[33]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] d[Log[B[33]]] + 
+       d[Log[T[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[33]]], d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] 
+        d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[9]]] + d[Log[B[33]]] \[Wedge] 
+        d[Log[B[9]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[4]]] + 
+       d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[B[9]]], d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[25]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[25]]] + d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[25]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]] + d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[6]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[15]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[T[4]]] + d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[T[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[8]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[8]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] d[Log[T[3]]] \[Wedge] 
+        d[Log[B[33]]] + d[Log[B[1]]] \[Wedge] d[Log[T[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[7]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[7]]] + d[Log[T[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[7]]], 
+      d[Log[B[10]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+        d[Log[B[33]]] + d[Log[T[1]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[T[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[23]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[33]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[5]]] \[Wedge] d[Log[T[2]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+        d[Log[B[33]]] + d[Log[T[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[33]]], d[Log[B[33]]] \[Wedge] 
+       d[Log[B[25]]] \[Wedge] d[Log[B[7]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[25]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[33]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[25]]], d[Log[B[10]]] \[Wedge] 
+       d[Log[B[6]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[9]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[33]]] \[Wedge] d[Log[B[9]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[4]]], 
+      d[Log[B[23]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[9]]] + d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[25]]] \[Wedge] d[Log[B[9]]], d[Log[B[5]]] \[Wedge] 
+       d[Log[B[2]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[33]]] \[Wedge] d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] 
+       d[Log[B[25]]], d[Log[B[5]]] \[Wedge] d[Log[B[2]]] \[Wedge] 
+        d[Log[B[10]]] \[Wedge] d[Log[B[33]]] + d[Log[B[10]]] \[Wedge] 
+        d[Log[B[2]]] \[Wedge] d[Log[B[6]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[15]]] \[Wedge] 
+        d[Log[B[4]]] + d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+        d[Log[B[7]]] \[Wedge] d[Log[B[4]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[33]]] \[Wedge] d[Log[B[15]]] \[Wedge] d[Log[B[8]]], 
+      d[Log[B[15]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[3]]] \[Wedge] 
+       d[Log[B[7]]], d[Log[B[1]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+       d[Log[B[3]]] \[Wedge] d[Log[B[15]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[10]]] \[Wedge] d[Log[B[3]]] \[Wedge] d[Log[B[33]]], 
+      d[Log[B[8]]] \[Wedge] d[Log[B[23]]] \[Wedge] d[Log[B[33]]] \[Wedge] 
+       d[Log[B[4]]], d[Log[B[1]]] \[Wedge] d[Log[B[23]]] \[Wedge] 
+       d[Log[B[33]]] \[Wedge] d[Log[B[8]]], d[Log[B[1]]] \[Wedge] 
+       d[Log[B[5]]] \[Wedge] d[Log[B[33]]] \[Wedge] d[Log[B[23]]], 
+      d[Log[B[1]]] \[Wedge] d[Log[B[5]]] \[Wedge] d[Log[B[10]]] \[Wedge] 
+       d[Log[B[33]]]}}
